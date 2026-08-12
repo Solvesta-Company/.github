@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a defect in a Solvesta product
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping us keep Solvesta products production-grade.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product / domain
+      options:
+        - Web platform
+        - Mobile app
+        - AI / data
+        - Enterprise (CRM / ERP)
+        - E-commerce / Salla Themes
+        - Cloud / DevOps
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Clear, reproducible description.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: Browser / OS / runtime / store / cloud
