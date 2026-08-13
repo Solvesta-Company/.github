@@ -55,12 +55,19 @@ We stay after launch. Solvesta is a delivery partner, not a one-off vendor.
 
 ## Organization
 
-| Team | Focus |
-|---|---|
-| [Engineering](https://github.com/orgs/Solvesta-Company/teams/engineering) | Cross-domain product & platform engineering |
-| [CRM](https://github.com/orgs/Solvesta-Company/teams/crm) | CRM / ERP product |
-| [Salla Themes](https://github.com/orgs/Solvesta-Company/teams/salla-themes) | E-commerce themes & marketplace |
-| [Product](https://github.com/orgs/Solvesta-Company/teams/product) | Packaging, roadmap, go-to-market |
+Teams map to Solvesta ERP departments. Delivery: task → branch → PR → QA. See [WORK_SCHEMA.md](../WORK_SCHEMA.md).
+
+| Team | ERP | Focus |
+|---|---|---|
+| [Engineering](https://github.com/orgs/Solvesta-Company/teams/engineering) | DEV | Platform & product engineering |
+| [Web](https://github.com/orgs/Solvesta-Company/teams/web) | DEV-WEB | Web |
+| [Mobile](https://github.com/orgs/Solvesta-Company/teams/mobile) | DEV-MOB | Mobile |
+| [CRM](https://github.com/orgs/Solvesta-Company/teams/crm) | DEV / PMO | CRM & ERP product |
+| [Salla Themes](https://github.com/orgs/Solvesta-Company/teams/salla-themes) | DES | E-commerce themes |
+| [Design](https://github.com/orgs/Solvesta-Company/teams/design) | DES | UI / visual |
+| [QA](https://github.com/orgs/Solvesta-Company/teams/qa) | QA | Quality |
+| [PMO](https://github.com/orgs/Solvesta-Company/teams/pmo) | PM | Delivery & reviews |
+| [Product](https://github.com/orgs/Solvesta-Company/teams/product) | ADMIN | Roadmap & GTM |
 
 ## Contact
 

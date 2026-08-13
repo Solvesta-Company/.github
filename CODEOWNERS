@@ -1,3 +1,10 @@
+# Default: engineering owns unspecified paths
 * @Solvesta-Company/engineering
 
 /profile/ @Solvesta-Company/product @Solvesta-Company/engineering
+
+# Product lines (inherited by other org repos that copy this file)
+# CRM / ERP
+# @Solvesta-Company/crm
+# Themes
+# @Solvesta-Company/salla-themes @Solvesta-Company/design
